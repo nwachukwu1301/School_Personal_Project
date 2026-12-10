@@ -1,0 +1,382 @@
+*{
+    border: solid 1px none;
+    /* box-sizing: border-box; */
+    /* margin: 0; */
+    /* padding: 0; */
+
+}
+.bg_body{
+    margin: auto;
+    background-color: white;
+    height: 100px;
+    transition: width 1.5s linear background-color is linear;
+
+}
+.bg_body:hover{
+    border-radius: 20px;
+    background-color:brown;
+    /* width: 1000px; */
+    
+
+}
+.bg_body h1{
+    margin-left: 210px;
+
+} 
+
+.bg_body h1:hover{
+    color: black;
+    margin-left: 210px;
+
+
+}
+
+.ph_body1{
+    border: solid 1px none;
+    background-color:darkslategrey;
+    width: 100%;
+    height: 50px;
+    
+
+
+}
+.call{
+    color: white;
+    margin-left: 900px;
+    font-size: 20px;
+    
+}
+.sm_icon{
+
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+    width: 40px;
+    position: relative;
+    left: 1100px;
+    top: -20px;
+
+}
+
+
+.link1{
+    border: solid 1px none;
+    background-color: darkslategrey;
+    width: 1000px;
+    height: 50px;
+    padding: 20px;
+
+}
+
+
+.sch_name{
+    border: solid 1px none;
+    width: 750px;
+    height: 40px;
+    color:aliceblue;
+    text-align: justify;
+    align-content: justify;
+    margin-left: 30px;
+    margin-top: -10px;   
+
+}
+
+.motto{
+    color: gold;
+    text-align: center;
+    margin-top: -30px;
+
+
+}
+
+.header_slide{
+    border: solid 1px none;
+    background-color:darkslategray;
+    width: 1200px;
+    height: 400px;
+    margin-top: 15px;
+    margin-left: 50px;
+
+}
+.header_slide img{
+    padding: 15px;
+    margin-left: -20px;
+    align-content: center;
+
+}
+
+
+
+.link2{
+    border: solid 1px none;
+    border-radius: 30px;
+    background-color:rgb(212, 208, 231);
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    gap: 30px;
+    padding: 10px;
+    margin-top: -25px;
+    
+    
+}    
+.link2 ul{
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+
+
+}    
+
+nav ul li .alink{
+    border-bottom: solid 5px red;
+}
+
+nav ul li a:hover{
+
+    border-bottom: solid 5px red;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+
+}
+.link2 :hover{
+    color: red;
+    font-size: 15px;
+    font-style: normal;
+}
+
+.school_board1{
+    border: solid 1px none;
+    border-radius: 50px;
+    width: 400px;
+    height: 600px;
+    background-color: rgb(212, 208, 231);
+    margin: 10px;
+    
+}
+.school_board2{
+    border: solid 1px none;
+    border-radius: 50px;
+    background-color: rgb(212, 208, 231);
+    width: 470px;
+    height: 600px;
+    margin: 10px;
+        
+}
+.school_board3{
+    border: solid 1px none;
+    border-radius: 50px;
+    width: 400px;
+    height: 600px;
+    background-color: rgb(212, 208, 231);
+    margin: 10px;
+}
+
+.img1{
+    width:  370px;
+    height: 210px;
+    border-radius: 50px;
+    padding: 10px;
+    transition: all 1.5s;
+}
+
+.img1:hover{
+    
+    transform: scale(1.5);
+    /* transform: rotate(360deg);     */
+}
+
+    
+#curr a{
+    background-color:mintcream;
+    color: blue;
+        
+}
+.figure1{
+    border: solid 1px none;
+    border-radius: 50px;
+    background-color:wheat;
+    width: 395px;
+    height: 260px;
+    padding: 0px;
+    position: relative;
+    left: -38px;
+    top: 10px;
+    z-index: 1;
+}
+
+.figure2{
+    border: solid 1px none;
+    border-radius: 50px;
+    background-color:wheat;
+    width: 395px;
+    height: 260px;
+    padding: 0px;
+    position: relative;
+    left: -35px;
+    top: 10px;
+    
+}
+
+.figcap1{
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    font-size: bold;
+    width: 400px;
+    margin-top: -10px;
+    background-color: orange;
+    z-index: 1;
+    transition: color 1.5s linear;
+        
+}
+
+.figcap1:hover{
+    color: blue;
+
+}
+.figcap2{
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    font-size: bold;
+    width: 390px;
+    margin-top: -20px;
+    background-color: orange;
+    transition: color 1.5s linear;
+    
+}
+
+.figcap2:hover{
+    color: red;
+
+}
+
+.img2{
+    width:  370px;
+    height: 250px;
+    border-radius: 50px;
+    padding: 10px;
+    transition: all 1.5s;
+    /* justify-content: center; */
+}
+
+.img2:hover{
+
+    transform: scale(0.5);
+
+
+}
+.drop1{
+    position: relative;
+
+}
+    .drop1 div{
+    position: absolute;
+    visibility: hidden;
+        
+    }
+.drop1:hover div{
+    visibility: visible;
+    width: 220px;
+    background-color:rgb(212, 208, 231);
+    z-index: 1;
+    padding: 10px;
+    
+}
+.drop1 div li{
+    border: solid 1px blue;
+    background-color: lightsteelblue;
+    width: 200px;
+    padding: 10px;
+        
+}
+.drop1 div li a{
+    display: block;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+        
+}
+
+    
+.badge{
+    border: solid 1px none;
+    border-radius: 20px;
+    height: 450px;    
+    background-color: darkslategrey;
+    margin: 20px;
+    margin-top: 85px;
+    
+}
+.badge3{
+    border: solid 1px none;
+    border-radius: 20px;
+    background-color: darkslategrey;
+    width: 100%;
+    height: 620px;
+    display: flex;
+    /* padding: 10px; */
+    /* margin: 20px; */
+} 
+    
+#div_tab{
+    border: solid 1px black;
+    background-color: grey;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+    
+}
+.early_years{
+    border: solid 1px none;
+    background-color: brown;
+    width: 35%;
+    height: 200px;
+    border-radius: 20px;
+    
+}
+
+.primary{
+    border: solid 1px none;
+    background-color: blue;
+    width: 30%;
+    height: 200px;
+    border-radius: 20px;
+    
+}
+
+.day_sec{
+    border: solid 1px none;
+    background-color: orange;
+    width: 35%;
+    height: 200px;
+    border-radius: 20px;
+
+}
+.reg{
+    border: 1px solid black ;
+    background-color: brown;
+    width: 100%;
+    height: 200px;
+    
+
+
+}
+
+
+
+    
+
+    
+
+
+
